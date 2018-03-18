@@ -1,0 +1,19 @@
+Proyecto a realizar Market Place  - Venta De Productos Online
+Integrantes
+Leonardo Ruiz 
+Steven Niño 
+Juan Diego Bernal
+
+----
+
+El proyecto que construiremos  para nuestra materia de Nuevas Tecnologías del Desarrollo (N.T.D.) sera utilizando JavaEE , teniendo en cuenta como servidor Glasfish 4.1 y lo desarrollaremos en Java(NetBeans) , emplearemos herramientas de maven como JPA (Java Persistence Aplication) que nos facilitara trabajar las capas de base de datos y lógica de programación de nuestro proyecto con un ámbito de objetos , cabe recalcar que el patrón de modelado que emplearemos en el proyecto sera de MVC  (Modelo - Vista - Controlador).
+
+
+
+----
+
+Modelo Relacional
+
+{{https://www.lucidchart.com/documents/view/1212ac86-fc98-4083-83ef-efac1e91972b|--Modelo-del-Proyecto}}
+
+
