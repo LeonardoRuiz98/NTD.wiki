@@ -1,8 +1,12 @@
 Proyecto a realizar Market Place  - Venta De Productos Online
+
+
+----
+
 Integrantes
-Leonardo Ruiz 
-Steven Niño 
-Juan Diego Bernal
+* Leonardo Ruiz 
+* Steven Niño 
+* Juan Diego Bernal
 
 ----
 
@@ -14,6 +18,6 @@ El proyecto que construiremos  para nuestra materia de Nuevas Tecnologías del D
 
 Modelo Relacional
 
-{{https://www.lucidchart.com/documents/view/1212ac86-fc98-4083-83ef-efac1e91972b|--Modelo-del-Proyecto}}
+https://www.lucidchart.com/documents/view/1212ac86-fc98-4083-83ef-efac1e91972b
 
 
