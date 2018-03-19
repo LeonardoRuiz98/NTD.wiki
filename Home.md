@@ -7,5 +7,5 @@ Bienvenidos a la wiki del proyecto KoLo, a continuación se presenta el diagrama
 
 https://www.lucidchart.com/documents/view/597a0887-38cd-4528-9a1b-4f8fffdfab22
 
-Link of Mackups
+Link of Mockups
 https://balsamiq.cloud/svao2ft/p8uhrb3
