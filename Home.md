@@ -1,5 +1,7 @@
 Welcome to the NTD wiki!!!
 
+Bienvenidos a la wiki del proyecto KoLo, a continuación se presenta el diagrama realacional de la base de datos del proyecto.
+
 ![](https://www.lucidchart.com/publicSegments/view/fa133df7-4631-43d0-bce1-3ec215cb364e/image.jpeg)
 
 
