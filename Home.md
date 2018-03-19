@@ -1,1 +1,1 @@
-Welcome to the NTD wiki!
+Welcome to the NTD wiki!![](https://www.lucidchart.com/publicSegments/view/5ca4a6fb-9ff4-4ee1-bd1c-565f680e6664/image.jpeg)
