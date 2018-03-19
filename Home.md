@@ -5,4 +5,5 @@ Welcome to the NTD wiki!!!
 
 https://www.lucidchart.com/documents/view/597a0887-38cd-4528-9a1b-4f8fffdfab22
 
-![]https://balsamiq.cloud/svao2ft/p8uhrb3
+Link of Mackups
+https://balsamiq.cloud/svao2ft/p8uhrb3
